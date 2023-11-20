@@ -8,4 +8,4 @@ Om een beter beeld te krijgen van onze aanpak, nodig ik je uit om een kijkje te 
 
 <img width="800" alt="Schermafbeelding 2023-11-20 om 14 26 47" src="https://github.com/rosahoffer/dont-repeat-yourself-component-library/assets/112861375/339bd90d-533f-41c1-a92e-e2fb05735bee">
 
-_Bekijk de live versie van het projectbord hier: [Projectbord](https://github.com/users/Sascha-davidson/projects/3/views/1)_
+Bekijk hier het projectboard: [Projectbord](https://github.com/users/Sascha-davidson/projects/3/views/1)
