@@ -21,7 +21,7 @@ Om het Atomic Design-principe toe te passen op mijn navigatiebalk-component heb 
 
 **Atomen:** 
 
-* Icoon (De SVG-pictogrammen voor Home, All Players, All Teams, All Tournaments, Current Tournament).
+* Icon (De SVG-pictogrammen voor Home, All Players, All Teams, All Tournaments, Current Tournament).
 
 **Moleculen:**
 
