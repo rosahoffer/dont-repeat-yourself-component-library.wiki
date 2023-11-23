@@ -13,3 +13,23 @@ Bekijk [hier](https://github.com/users/Sascha-davidson/projects/3/views/1) het p
 ## Ontwerpen
 
 **Atomic Design**
+
+Atomic Design is gebaseerd op het idee van het opbreken van de UI in kleinere, herbruikbare bouwstenen. Deze bouwstenen worden op een hiërarchische manier georganiseerd en vormen samen de complete gebruikersinterface. De termen die worden gebruikt in Atomic Design zijn geïnspireerd op de structuur van atomen in de natuurkunde, en ze omvatten: Atomen, Moleculen, Organismen, Templates en Pagina's.
+
+Om het Atomic Design-principe toe te passen op mijn navigatiebalk-component heb ik een hieronder een manier om dit te organiseren:
+
+
+**Atomen:** 
+
+* Icoon (bijvoorbeeld SVG-pictogrammen voor Home, All Players, All Teams, All Tournaments, Current Tournament).
+
+**Moleculen:**
+
+* LinkWithIcon: Een combinatie van een Icoon en een tekstlink.
+
+**Organismen:**
+
+* NavigationBar: Bevat de vijf LinkWithIcon-moleculen.
+
+## Bouwen
+
