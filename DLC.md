@@ -9,3 +9,7 @@ Voor deze leertaak heb ik samen met mijn projectgroep de tijd genomen om gezamen
 <img width="800" alt="Schermafbeelding 2023-11-20 om 14 26 47" src="https://github.com/rosahoffer/dont-repeat-yourself-component-library/assets/112861375/339bd90d-533f-41c1-a92e-e2fb05735bee">
 
 Bekijk [hier](https://github.com/users/Sascha-davidson/projects/3/views/1) het projectboard
+
+## Ontwerpen
+
+**Atomic Design**
