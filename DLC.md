@@ -35,7 +35,7 @@ Om het Atomic Design-principe toe te passen op mijn navigatiebalk-component heb 
 ***
 
 
-**Atomic Design Navigatiebalk Component**
+_**Atomic Design** Navigatiebalk Component:_
 
 <img width="300" alt="Schermafbeelding 2023-11-23 om 16 06 37" src="https://github.com/rosahoffer/dont-repeat-yourself-component-library/assets/112861375/0fb50060-9a6e-446a-b4ce-d2ddb455a28a">
 
