@@ -42,5 +42,55 @@ _**Atomic Design** Navigatiebalk Component:_
 
 ## Bouwen
 
+# Atomic Design in de Bouwfase
 
+Tijdens de bouwfase heb ik mijn focus gelegd op het implementeren van Atomic Design in mijn navigatiebalk-component. Om dit te bereiken, heb ik eerst een mapstructuur uitgewerkt om een duidelijk beeld te krijgen van waar ik elk onderdeel moet plaatsen binnen de Atomic Design-structuur. Hieronder staat een voorbeeld van deze structuur:
 
+```plaintext
+src/
+|-- components/
+|   |-- atoms/
+|   |   |-- Icon.svelte
+|   |
+|   |-- molecules/
+|   |   |-- LinkWithIcon.svelte
+|   |
+|   |-- organisms/
+|       |-- NavigationBar.svelte
+|
+|-- routes/
+|   |-- page.svelte
+|
+|-- static/
+|   |-- styles/
+|   |   |-- global.css
+|
+|-- app.html
+```
+
+Ik heb alle "icons" in mijn navigatiebalk verdeeld over atoms en hier alle SVG's geplaatst. Vervolgens heb ik in molecules alle atoms ingeladen in mijn document en deze bestanden "buttons" genoemd. Daarna heb ik in organisms de NavigationBar opgemaakt door alle moleculen in te laden. Ten slotte heb ik de complete navigatiebalk ingeladen in mijn page.svelte. Hier is een voorbeeld van de opmaak van de navigatiebalk:
+
+```
+<script>
+    import HomeButton from '/src/components/molecules/HomeButton.svelte';
+    import AllPlayersButton from '/src/components/molecules/AllPlayersButton.svelte';
+    import AllTeamsButton from '/src/components/molecules/AllTeamsButton.svelte';
+    import AllTournamentsButton from '/src/components/molecules/AllTournamentsButton.svelte';
+    import CurrentTournamentButton from '/src/components/molecules/CurrentTournamentButton.svelte';
+</script>
+  
+<main>
+    <section>
+        <nav aria-label="Main Navigation">
+            <HomeButton />
+            <AllPlayersButton />
+            <AllTeamsButton />
+            <AllTournamentsButton />
+            <CurrentTournamentButton />
+        </nav>
+    </section>
+</main>
+
+```
+
+Dit gestructureerde ontwerp volgens het Atomic Design-principe helpt bij het organiseren en begrijpen van de codebase.
