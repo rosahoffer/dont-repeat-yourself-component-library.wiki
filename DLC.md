@@ -1,6 +1,6 @@
 ## Analyseren
 
-**Project indelen volgende de development lifecycle**
+### Project indelen volgende de development lifecycle
 
 Voor deze leertaak heb ik samen met mijn projectgroep de tijd genomen om gezamenlijk de stappen van de development-lifecycle toe te passen op ons project. We zijn samengekomen om de benodigde taken in te vullen in het projectbord dat specifiek is toegewijd aan deze leertaak. Tijdens deze sessie hebben we elk deel van onze 'Development Lifecycle' (dlc) toegewezen aan het projectbord, waarbij ik tags heb gebruikt om aan te geven in welke fase van de dlc elke taak zich bevindt. Dit proces is essentieel om een helder overzicht te krijgen van onze planning. Om een beter beeld te krijgen van onze aanpak, nodig ik je uit om een kijkje te nemen op het volgende screenshot van ons projectbord:
 
@@ -24,7 +24,7 @@ Om helderheid te verkrijgen, heb ik besloten om in Microsoft Teams de vraag te s
 
 ## Ontwerpen
 
-**Atomic Design**
+### Atomic Design
 
 Atomic Design is gebaseerd op het idee van het opbreken van de UI in kleinere, herbruikbare bouwstenen. Deze bouwstenen worden op een hiërarchische manier georganiseerd en vormen samen de complete gebruikersinterface. De termen die worden gebruikt in Atomic Design zijn geïnspireerd op de structuur van atomen in de natuurkunde, en ze omvatten: Atomen, Moleculen, Organismen, Templates en Pagina's.
 
@@ -54,7 +54,7 @@ _**Atomic Design** Navigatiebalk Component:_
 
 ## Bouwen
 
-**Atomic Design in de Bouwfase**
+### Atomic Design in de Bouwfase
 
 Tijdens de bouwfase heb ik mijn focus gelegd op het implementeren van Atomic Design in mijn navigatiebalk-component. Om dit te bereiken, heb ik eerst een mapstructuur uitgewerkt om een duidelijk beeld te krijgen van waar ik elk onderdeel moet plaatsen binnen de Atomic Design-structuur. Hieronder staat een voorbeeld van deze structuur:
 
