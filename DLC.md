@@ -10,6 +10,18 @@ Voor deze leertaak heb ik samen met mijn projectgroep de tijd genomen om gezamen
 
 Bekijk [hier](https://github.com/users/Sascha-davidson/projects/3/views/1) het projectboard
 
+**Voortgang en Communicatie**
+
+In de loop van onze samenwerking heb ik zorgvuldig de voortgang in de gaten gehouden door regelmatig onze teamleden op de hoogte te stellen van onze activiteiten. In het onderstaande gesprek deel ik de voortgang met mijn team en vraag ik hen naar de vorderingen bij de bouw van onze geselecteerde componenten.
+
+<img width="800" alt="Schermafbeelding 2023-11-29 om 10 43 37" src="https://github.com/rosahoffer/dont-repeat-yourself-component-library/assets/112861375/c77c22ea-4507-4113-aaa9-e810b9b494ac">
+
+Gedurende het project heb ik regelmatig de stand van zaken gepeild, bijvoorbeeld door te informeren naar de voortgang van het creëren van een library. Tevens deel ik met mijn team wat ik zelf heb bijgedragen. Helaas heb ik weinig respons ontvangen, waardoor ik niet goed op de hoogte ben van de activiteiten en voortgang van de rest van het team.
+
+Om helderheid te verkrijgen, heb ik besloten om in Microsoft Teams de vraag te stellen of het überhaupt noodzakelijk is om deze week een sprintreview te houden met de opdrachtgever, gezien de beperkte vooruitgang die is geboekt. Het is mijn streven om de communicatie te verbeteren en samen tot effectievere resultaten te komen.
+
+<img width="800" alt="Schermafbeelding 2023-11-29 om 10 56 52" src="https://github.com/rosahoffer/dont-repeat-yourself-component-library/assets/112861375/f20750ce-aacb-43e0-9126-03c1b0105c3b">
+
 ## Ontwerpen
 
 **Atomic Design**
