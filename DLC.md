@@ -10,7 +10,7 @@ Voor deze leertaak heb ik samen met mijn projectgroep de tijd genomen om gezamen
 
 Bekijk [hier](https://github.com/users/Sascha-davidson/projects/3/views/1) het projectboard
 
-**Voortgang en Communicatie**
+### Voortgang en Communicatie
 
 In de loop van onze samenwerking heb ik zorgvuldig de voortgang in de gaten gehouden door regelmatig onze teamleden op de hoogte te stellen van onze activiteiten. In het onderstaande gesprek deel ik de voortgang met mijn team en vraag ik hen naar de vorderingen bij de bouw van onze geselecteerde componenten.
 
