@@ -1,4 +1,4 @@
-# Samenvatting Kampvuursessie Sprint 16
+
 
 ## 1. Samenwerkingsevaluatie
 - **Problemen:** Slechte communicatie, gebrek aan pro-activiteit tijdens de opdracht, en onvoldoende aanwezigheid i.v.m ziekte.
