@@ -104,4 +104,4 @@ Ik heb alle "icons" in mijn navigatiebalk verdeeld over atoms en hier alle SVG's
 </main>
 ```
 
-Dit gestructureerde ontwerp volgens het Atomic Design-principe helpt bij het organiseren en begrijpen van de codebase.
+Dit gestructureerde ontwerp volgens het Atomic Design-principe helpt bij het organiseren en begrijpen van de codebase. Bekijk [hier](https://github.com/rosahoffer/dont-repeat-yourself-component-building-block/tree/main/src/components) de code van mijn component.
