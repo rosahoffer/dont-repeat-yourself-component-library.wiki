@@ -14,7 +14,7 @@
 - **Sascha:** Verplaatste voltooide taken in het projectboard naar "Done".
 
 ## 5. Verbeterpunten voor volgende samenwerking
-- Vooraf taken aanmaken.
+- Rolverdeling
 - Verbeterde communicatie.
 - Wekelijkse stand-up op een vaste tijd en datum.
 - Mogelijk gezamenlijk aan tafel werken.
